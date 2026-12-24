@@ -33,7 +33,7 @@ import kotlin.concurrent.thread
 
 class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
 
-    private val model = "gemini-2.5-flash"
+   private val model = "gemini-3.5-flash-lite"
     private val langs = listOf("en-IN", "hi-IN", "kn-IN")
     private var langIdx = 0
 
